@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { ACCESSORIES_ROUTES } from './features/accessories/accessories.routes';\nexport const routes = [{\n  path: '',\n  pathMatch: 'full',\n  redirectTo: 'accessories'\n}, {\n  path: 'accessories',\n  children: ACCESSORIES_ROUTES\n}, {\n  path: '**',\n  redirectTo: 'accessories'\n}];","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

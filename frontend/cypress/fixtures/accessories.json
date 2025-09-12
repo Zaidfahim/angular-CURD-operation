@@ -1,0 +1,4 @@
+[
+  { "name": "Mouse pad", "description": "leather", "totalQuantity": 10, "availableQuantity": 7, "cost": 2000, "isActive": true },
+  { "name": "Keyboard", "description": "Mechanical", "totalQuantity": 5, "availableQuantity": 5, "cost": 49.99, "isActive": true }
+]

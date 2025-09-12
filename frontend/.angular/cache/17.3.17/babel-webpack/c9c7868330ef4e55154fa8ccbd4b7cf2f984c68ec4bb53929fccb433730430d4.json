@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { AccessoryListContainer } from './containers/accessory-list.container';\nexport const ACCESSORIES_ROUTES = [{\n  path: '',\n  component: AccessoryListContainer\n}];","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
